@@ -37,3 +37,5 @@ Each project has its own scope. The individual READMEs explain how to run it, ho
 主要用到 Python，也会碰 C#、网页和电路。比起把项目写得很大，我更在意能不能说明白它做了什么、为什么这样做。
 
 Mostly Python, with some C#, web development and circuit design along the way. I like projects whose purpose and moving parts are easy to explain.
+
+<p align="right"><a href="https://github.com/Flapflops3"><img src="./.github/flapflops-signature.png" width="128" alt="Flapflops"></a></p>
