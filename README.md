@@ -12,7 +12,7 @@ I’m **Flapflops**. I made a desktop player to find records by their covers. Wh
 | --- | --- |
 | **[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)** · Flip through albums and follow synced lyrics | **[Paperfold](https://github.com/Flapflops3/Paperfold)** · Turn screenshots into a foldout guide |
 | [Downloads](https://github.com/Flapflops3/Self-Coverflow/releases) · [Watch the film](https://youtu.be/A26_zEa_ttM) | [Try the reader](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [Watch the film](https://youtu.be/z8GkIXnMs3I) |
-| [![AI Yearbook · A frog reading a year of conversations](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · Turn AI conversations and usage stats into an interactive yearbook you can read offline<br><br>[Explore the demo](https://flapflops3.github.io/AI-Yearbook/en.html) · [Download the latest ZIP with the offline edition and Skill](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
+| [![AI Yearbook · A walking yearbook trying to tuck two chat bubbles back between its pages](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/main/.github/cover.png?v=2)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · Turn AI conversations and usage stats into an interactive yearbook you can read offline<br><br>[Explore the demo](https://flapflops3.github.io/AI-Yearbook/en.html) · [Download the latest ZIP with the offline edition and Skill](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
 
 ## Tools and experiments
 
