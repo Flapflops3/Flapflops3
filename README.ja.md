@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.zh-CN.md">简体中文</a>　·　<strong>日本語</strong>　·　<a href="https://github.com/Flapflops3">English</a></p>
 
-![Flapflops · 散歩に出かけた一足のビーチサンダル](.github/cover.png)
+![Flapflops · スニーカーを履いて散歩するカエル](.github/cover.png)
 
 **Flapflops** です。ジャケットを見ながらレコードを探したくて、デスクトップ用の音楽プレーヤーを作りました。その説明書が必要になったので、今度は説明書を作るツールも作りました
 
@@ -12,10 +12,7 @@
 | --- | --- |
 | **[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)** · アルバムをめくりながら、曲に合わせて歌詞を読む | **[Paperfold](https://github.com/Flapflops3/Paperfold)** · スクリーンショットから折りたたみ式のガイドを作る |
 | [ダウンロード](https://github.com/Flapflops3/Self-Coverflow/releases) · [紹介動画を見る](https://youtu.be/A26_zEa_ttM) | [リーダーを試す](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [紹介動画を見る](https://youtu.be/z8GkIXnMs3I) |
-
-**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · AI との会話や利用記録を、オフラインで読めるインタラクティブな年鑑にまとめる
-
-[日本語のサンプルを見る](https://flapflops3.github.io/AI-Yearbook/ja.html) · [オフライン版と Skill を収めた最新版 ZIP をダウンロード](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip)
+| [![AI Yearbook · 一年分の会話をまとめた年鑑を読むカエル](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · AI との会話や利用記録を、オフラインで読めるインタラクティブな年鑑にまとめる<br><br>[日本語のサンプルを見る](https://flapflops3.github.io/AI-Yearbook/ja.html) · [オフライン版と Skill を収めた最新版 ZIP をダウンロード](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
 
 ## ツールと実験
 

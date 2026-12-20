@@ -1,6 +1,6 @@
 <p align="center"><strong>简体中文</strong>　·　<a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.ja.md">日本語</a>　·　<a href="https://github.com/Flapflops3">English</a></p>
 
-![Flapflops · 两只人字拖出门散步](.github/cover.png)
+![Flapflops · 穿着运动鞋散步的青蛙](.github/cover.png)
 
 我是 **Flapflops**。为了看封面找唱片，我做了一个桌面播放器。后来要给它写说明书，我又做了一个制作说明书的工具
 
@@ -12,10 +12,7 @@
 | --- | --- |
 | **[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)** · 翻看专辑封面，跟着音乐看同步歌词 | **[Paperfold](https://github.com/Flapflops3/Paperfold)** · 用截图做一本能折叠、展开的图文手册 |
 | [下载播放器](https://github.com/Flapflops3/Self-Coverflow/releases) · [观看短片](https://youtu.be/A26_zEa_ttM) | [体验阅读器](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [观看短片](https://youtu.be/z8GkIXnMs3I) |
-
-**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · 把与 AI 的对话和使用统计做成一本可以离线翻阅的互动年鉴
-
-[浏览中文示例](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN) · [下载离线版和 Skill 的最新 ZIP 包](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip)
+| [![AI Yearbook · 青蛙翻看记录了一年对话的年鉴](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · 把与 AI 的对话和使用统计做成一本可以离线翻阅的互动年鉴<br><br>[浏览中文示例](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN) · [下载离线版和 Skill 的最新 ZIP 包](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
 
 ## 工具与实验
 
