@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.zh-CN.md">简体中文</a>　·　<a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.ja.md">日本語</a>　·　<strong>English</strong></p>
 
-![Flapflops · A frog in sneakers out for a walk](.github/cover.png)
+![Flapflops · A long-haired frog with a small tuft of hair below its mouth · here there and everywhere · Not just otaku](.github/cover.png)
 
 I’m **Flapflops**. I made a desktop player to find records by their covers. When I needed a manual for it, I built a tool that makes manuals
 

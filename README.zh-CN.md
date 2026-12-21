@@ -1,6 +1,6 @@
 <p align="center"><strong>简体中文</strong>　·　<a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.ja.md">日本語</a>　·　<a href="https://github.com/Flapflops3">English</a></p>
 
-![Flapflops · 穿着运动鞋散步的青蛙](.github/cover.png)
+![Flapflops · 下唇留着一小撮胡子的长发青蛙 · here there and everywhere · Not just otaku](.github/cover.png)
 
 我是 **Flapflops**。为了看封面找唱片，我做了一个桌面播放器。后来要给它写说明书，我又做了一个制作说明书的工具
 
