@@ -1,6 +1,6 @@
 <p align="center"><a href="https://github.com/Flapflops3/Flapflops3/blob/main/README.zh-CN.md">简体中文</a>　·　<strong>日本語</strong>　·　<a href="https://github.com/Flapflops3">English</a></p>
 
-![Flapflops · 下唇の下に小さなひげを生やした長髪のカエル · here there and everywhere · Not just otaku](.github/cover.png)
+![Flapflops · 下唇の下に小さなひげを生やした長髪のカエル · here there and everywhere · Not just otaku](https://raw.githubusercontent.com/Flapflops3/Flapflops3/main/.github/cover.png?v=fb79cba7)
 
 **Flapflops** です。ジャケットを見ながらレコードを探したくて、デスクトップ用の音楽プレーヤーを作りました。その説明書が必要になったので、今度は説明書を作るツールも作りました
 
