@@ -4,7 +4,7 @@
 
 我是 **Flapflops**。为了看封面找唱片，我做了一个桌面播放器。后来要给它写说明书，我又做了一个制作说明书的工具
 
-**[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)**　·　**[Paperfold](https://github.com/Flapflops3/Paperfold)**　·　**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)**　·　[全部仓库](https://github.com/Flapflops3?tab=repositories)
+**[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)**　·　**[Paperfold](https://github.com/Flapflops3/Paperfold)**　·　**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)**　·　**[Skill Case](https://github.com/Flapflops3/Skill-Case/blob/main/README.zh.md)**　·　[全部仓库](https://github.com/Flapflops3?tab=repositories)
 
 ## 桌上的项目
 
@@ -12,7 +12,9 @@
 | --- | --- |
 | **[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)** · 翻看专辑封面，跟着音乐看同步歌词 | **[Paperfold](https://github.com/Flapflops3/Paperfold)** · 用截图做一本能折叠、展开的图文手册 |
 | [下载播放器](https://github.com/Flapflops3/Self-Coverflow/releases) · [观看短片](https://youtu.be/A26_zEa_ttM) | [体验阅读器](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [观看短片](https://youtu.be/z8GkIXnMs3I) |
-| [![AI Yearbook · 一本边走边把对话气泡往书页里塞的年鉴](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/refs/heads/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · 把与 AI 的对话和使用统计做成一本可以离线翻阅的互动年鉴<br><br>[浏览中文示例](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN) · [下载离线版和 Skill 的最新 ZIP 包](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
+| [![AI Yearbook · 一本边走边把对话气泡往书页里塞的年鉴](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/refs/heads/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | [![Skill Case · 打开卡带盒挑选卡带的青蛙](https://raw.githubusercontent.com/Flapflops3/Skill-Case/main/.github/cover.png)](https://github.com/Flapflops3/Skill-Case/blob/main/README.zh.md) |
+| **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · 把与 AI 的对话和使用统计做成一本可以离线翻阅的互动年鉴 | **[Skill Case](https://github.com/Flapflops3/Skill-Case/blob/main/README.zh.md)** · 看封面挑选 Skill、Agent 和 Tool |
+| [浏览中文示例](https://flapflops3.github.io/AI-Yearbook/?lang=zh-CN) · [下载离线版和 Skill 的最新 ZIP 包](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) | [在线试用](https://flapflops3.github.io/Skill-Case/?lang=zh) · [下载 Windows 版](https://github.com/Flapflops3/Skill-Case/releases/latest) |
 
 ## 工具与实验
 

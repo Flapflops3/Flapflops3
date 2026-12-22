@@ -4,7 +4,7 @@
 
 I’m **Flapflops**. I made a desktop player to find records by their covers. When I needed a manual for it, I built a tool that makes manuals
 
-**[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)**　·　**[Paperfold](https://github.com/Flapflops3/Paperfold)**　·　**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)**　·　[All repositories](https://github.com/Flapflops3?tab=repositories)
+**[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)**　·　**[Paperfold](https://github.com/Flapflops3/Paperfold)**　·　**[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)**　·　**[Skill Case](https://github.com/Flapflops3/Skill-Case)**　·　[All repositories](https://github.com/Flapflops3?tab=repositories)
 
 ## On my desk
 
@@ -12,7 +12,9 @@ I’m **Flapflops**. I made a desktop player to find records by their covers. Wh
 | --- | --- |
 | **[Self Coverflow](https://github.com/Flapflops3/Self-Coverflow)** · Flip through albums and follow synced lyrics | **[Paperfold](https://github.com/Flapflops3/Paperfold)** · Turn screenshots into a foldout guide |
 | [Downloads](https://github.com/Flapflops3/Self-Coverflow/releases) · [Watch the film](https://youtu.be/A26_zEa_ttM) | [Try the reader](https://github.com/Flapflops3/Paperfold/releases/download/v1.0.0/Paperfold.html) · [Watch the film](https://youtu.be/z8GkIXnMs3I) |
-| [![AI Yearbook · A walking yearbook trying to tuck two chat bubbles back between its pages](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/refs/heads/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · Turn AI conversations and usage stats into an interactive yearbook you can read offline<br><br>[Explore the demo](https://flapflops3.github.io/AI-Yearbook/en.html) · [Download the latest ZIP with the offline edition and Skill](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) |
+| [![AI Yearbook · A walking yearbook trying to tuck two chat bubbles back between its pages](https://raw.githubusercontent.com/Flapflops3/AI-Yearbook/refs/heads/main/.github/cover.png)](https://github.com/Flapflops3/AI-Yearbook) | [![Skill Case · A frog picking a cartridge](https://raw.githubusercontent.com/Flapflops3/Skill-Case/main/.github/cover.png)](https://github.com/Flapflops3/Skill-Case) |
+| **[AI-Yearbook](https://github.com/Flapflops3/AI-Yearbook)** · Turn AI conversations and usage stats into an interactive yearbook you can read offline | **[Skill Case](https://github.com/Flapflops3/Skill-Case)** · Find Skills, Agents and Tools by their covers |
+| [Explore the demo](https://flapflops3.github.io/AI-Yearbook/en.html) · [Download the latest ZIP with the offline edition and Skill](https://github.com/Flapflops3/AI-Yearbook/releases/latest/download/AI-Yearbook.zip) | [Try a cartridge](https://flapflops3.github.io/Skill-Case/?lang=en) · [Download for Windows](https://github.com/Flapflops3/Skill-Case/releases/latest) |
 
 ## Tools and experiments
 
